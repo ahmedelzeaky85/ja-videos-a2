@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ja-a2-day11-s01",
+   "ja": "チェックインをおねがいします。",
+   "ar": "عايز أعمل تشيك إن",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ja-a2-day11-s02",
+   "ja": "よやくがあります。",
+   "ar": "عندي حجز",
+   "bytes": 14592
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ja-a2-day11-s03",
+   "ja": "へやはなんかいですか。",
+   "ar": "الأوضة في الدور الكام؟",
+   "bytes": 15168
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ja-a2-day11-s04",
+   "ja": "パスポートをみせてください。",
+   "ar": "وريني الباسبور لو سمحت",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ja-a2-day11-s05",
+   "ja": "あさごはんはなんじからですか。",
+   "ar": "الفطار من الساعة كام؟",
+   "bytes": 20352
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ja-a2-day11-s06",
+   "ja": "インターネットはつかえますか。",
+   "ar": "في إنترنت؟",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ja-a2-day11-s07",
+   "ja": "タオルをもういちまいください。",
+   "ar": "هات فوطة كمان",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ja-a2-day11-s08",
+   "ja": "エアコンがつきません。",
+   "ar": "التكييف مش شغال",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ja-a2-day11-s09",
+   "ja": "チェックアウトはなんじですか。",
+   "ar": "الشيك أوت الساعة كام؟",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ja-a2-day11-s10",
+   "ja": "ありがとうございました。たすかりました。",
+   "ar": "شكراً، ساعدتني كتير",
+   "bytes": 19392
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ja-a2-day09-s01",
+   "ja": "あしたはなにをしますか。",
+   "ar": "هتعمل إيه بكرة؟",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ja-a2-day09-s02",
+   "ja": "あしたはしごとがやすみです。",
+   "ar": "بكرة أجازة من الشغل",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ja-a2-day09-s03",
+   "ja": "どようびにあいましょう。",
+   "ar": "نتقابل السبت",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ja-a2-day09-s04",
+   "ja": "なんじがあいですか。",
+   "ar": "الساعة كام تناسبك؟",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ja-a2-day09-s05",
+   "ja": "ごごしちじはどうですか。",
+   "ar": "7 بالليل تمام؟",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ja-a2-day09-s06",
+   "ja": "はい、だいじょうぶです。",
+   "ar": "أيوه، تمام",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ja-a2-day09-s07",
+   "ja": "どこであいましょうか。",
+   "ar": "نتقابل فين؟",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ja-a2-day09-s08",
+   "ja": "えきのまえでどうですか。",
+   "ar": "قدام المحطة إيه رأيك؟",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ja-a2-day09-s09",
+   "ja": "おくれてすみません。",
+   "ar": "آسف على التأخير",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ja-a2-day09-s10",
+   "ja": "だいじょうぶです。わたしもいまきました。",
+   "ar": "مفيش مشكلة، أنا كمان لسه وصلت",
+   "bytes": 23424
+  }
+ ]
+}

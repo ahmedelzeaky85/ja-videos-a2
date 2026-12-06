@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ja-a2-day13-s01",
+   "ja": "どうしましたか。",
+   "ar": "مالك؟ إيه اللي حصل؟",
+   "bytes": 11712
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ja-a2-day13-s02",
+   "ja": "あたまがいたいです。",
+   "ar": "عندي صداع",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ja-a2-day13-s03",
+   "ja": "おなかがいたいです。",
+   "ar": "بطني بتوجعني",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ja-a2-day13-s04",
+   "ja": "ねつがあります。",
+   "ar": "عندي حرارة",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ja-a2-day13-s05",
+   "ja": "くすりをください。",
+   "ar": "عايز دوا",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ja-a2-day13-s06",
+   "ja": "びょういんへいきたいです。",
+   "ar": "عايز أروح المستشفى",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ja-a2-day13-s07",
+   "ja": "だいじょうぶですか。",
+   "ar": "إنت كويس؟",
+   "bytes": 11712
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ja-a2-day13-s08",
+   "ja": "すこしやすみます。",
+   "ar": "هرتاح شوية",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ja-a2-day13-s09",
+   "ja": "みずをたくさんのみます。",
+   "ar": "هشرب ميّة كتير",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ja-a2-day13-s10",
+   "ja": "おだいじに。",
+   "ar": "سلامتك",
+   "bytes": 10368
+  }
+ ]
+}
