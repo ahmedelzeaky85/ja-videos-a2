@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ja-a2-day19-s01",
+   "ja": "にほんへいったことがありますか。",
+   "ar": "رحت اليابان قبل كده؟",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ja-a2-day19-s02",
+   "ja": "はい、いちどいきました。",
+   "ar": "أيوه، رحت مرة",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ja-a2-day19-s03",
+   "ja": "すしをたべたことがありますか。",
+   "ar": "أكلت سوشي قبل كده؟",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ja-a2-day19-s04",
+   "ja": "いいえ、まだありません。",
+   "ar": "لأ، لسه",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ja-a2-day19-s05",
+   "ja": "きょねんにほんごをはじめました。",
+   "ar": "بدأت ياباني السنة اللي فاتت",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ja-a2-day19-s06",
+   "ja": "こどものとき、よくあそびました。",
+   "ar": "وأنا صغير كنت بلعب كتير",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ja-a2-day19-s07",
+   "ja": "それははじめてです。",
+   "ar": "دي أول مرة",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ja-a2-day19-s08",
+   "ja": "とてもたのしかったです。",
+   "ar": "كانت ممتعة جداً",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ja-a2-day19-s09",
+   "ja": "もうおわりました。",
+   "ar": "خلصت خلاص",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ja-a2-day19-s10",
+   "ja": "まだです。あとでします。",
+   "ar": "لسه. هعمله بعدين",
+   "bytes": 18048
+  }
+ ]
+}
