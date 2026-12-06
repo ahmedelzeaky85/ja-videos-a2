@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ja-a2-day21-s01",
+   "ja": "こんばんいっしょにごはんをたべませんか。",
+   "ar": "ما نتعشى مع بعض النهاردة بالليل؟",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ja-a2-day21-s02",
+   "ja": "いいですね。どこへいきますか。",
+   "ar": "فكرة حلوة. نروح فين؟",
+   "bytes": 22464
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ja-a2-day21-s03",
+   "ja": "ちかくのレストランはどうですか。",
+   "ar": "مطعم قريب إيه رأيك؟",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ja-a2-day21-s04",
+   "ja": "なんじにあいましょうか。",
+   "ar": "نتقابل الساعة كام؟",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ja-a2-day21-s05",
+   "ja": "わたしはちょっといそがしいです。",
+   "ar": "أنا مشغول شوية",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ja-a2-day21-s06",
+   "ja": "じゃ、あしたはどうですか。",
+   "ar": "طيب، بكرة إيه رأيك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ja-a2-day21-s07",
+   "ja": "あしたはだいじょうぶです。",
+   "ar": "بكرة تمام",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ja-a2-day21-s08",
+   "ja": "たのしみにしています。",
+   "ar": "مستنيها بفارغ الصبر",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ja-a2-day21-s09",
+   "ja": "ごめんなさい、いけません。",
+   "ar": "آسف، مش هقدر أروح",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ja-a2-day21-s10",
+   "ja": "またこんどさそってください。",
+   "ar": "اعزمني تاني المرة الجاية",
+   "bytes": 15744
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ja-a2-day23-s01",
+   "ja": "ぎんこうはなんじからですか。",
+   "ar": "البنك بيفتح من الساعة كام؟",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ja-a2-day23-s02",
+   "ja": "おかねをおろしたいです。",
+   "ar": "عايز أسحب فلوس",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ja-a2-day23-s03",
+   "ja": "カードをいれてもいいですか。",
+   "ar": "أدخل الكارت هنا؟",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ja-a2-day23-s04",
+   "ja": "ここにサインしてください。",
+   "ar": "وقّع هنا لو سمحت",
+   "bytes": 13824
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ja-a2-day23-s05",
+   "ja": "ゆうびんきょくはどこですか。",
+   "ar": "مكتب البريد فين؟",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ja-a2-day23-s06",
+   "ja": "これをエジプトにおくりたいです。",
+   "ar": "عايز أبعت ده لمصر",
+   "bytes": 21504
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ja-a2-day23-s07",
+   "ja": "いくらかかりますか。",
+   "ar": "هيكلف كام؟",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ja-a2-day23-s08",
+   "ja": "いつとどきますか。",
+   "ar": "هيوصل إمتى؟",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ja-a2-day23-s09",
+   "ja": "ATMはどこにありますか。",
+   "ar": "الـ ATM فين؟",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ja-a2-day23-s10",
+   "ja": "ありがとうございました。",
+   "ar": "شكراً جزيلاً",
+   "bytes": 15168
+  }
+ ]
+}

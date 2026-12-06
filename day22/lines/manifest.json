@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ja-a2-day22-s01",
+   "ja": "きっぷはいくらですか。",
+   "ar": "التذكرة بكام؟",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ja-a2-day22-s02",
+   "ja": "かたみちですか、おうふくですか。",
+   "ar": "ذهاب فقط ولا ذهاب وعودة؟",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ja-a2-day22-s03",
+   "ja": "おうふくでおねがいします。",
+   "ar": "ذهاب وعودة لو سمحت",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ja-a2-day22-s04",
+   "ja": "しんかんせんにのりたいです。",
+   "ar": "عايز أركب الشينكانسن",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ja-a2-day22-s05",
+   "ja": "なんじはつですか。",
+   "ar": "بيتحرك الساعة كام؟",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ja-a2-day22-s06",
+   "ja": "つぎのはっしゃはごぜんくじです。",
+   "ar": "الرحلة اللي جاية 9 الصبح",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ja-a2-day22-s07",
+   "ja": "のりかえはありますか。",
+   "ar": "في تغيير قطار؟",
+   "bytes": 43584
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ja-a2-day22-s08",
+   "ja": "このでんしゃはおそいです。",
+   "ar": "القطار ده بطيء",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ja-a2-day22-s09",
+   "ja": "まどぎわのせきをおねがいします。",
+   "ar": "عايز كرسي جنب الشباك",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ja-a2-day22-s10",
+   "ja": "きをつけていってらっしゃい。",
+   "ar": "خد بالك، وترجع بالسلامة",
+   "bytes": 22272
+  }
+ ]
+}
