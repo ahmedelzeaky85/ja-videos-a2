@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ja-a2-day29-s01",
+   "ja": "にほんのせいかつはどうですか。",
+   "ar": "الحياة في اليابان إيه أخبارها؟",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ja-a2-day29-s02",
+   "ja": "とてもべんりです。",
+   "ar": "مريحة جداً",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ja-a2-day29-s03",
+   "ja": "でも、すこしおかねがかかります。",
+   "ar": "بس بتكلف فلوس شوية",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ja-a2-day29-s04",
+   "ja": "ごみのルールがたいへんです。",
+   "ar": "قواعد الزبالة صعبة",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ja-a2-day29-s05",
+   "ja": "でんしゃはとてもきれいです。",
+   "ar": "القطارات نضيفة جداً",
+   "bytes": 55104
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ja-a2-day29-s06",
+   "ja": "コンビニがどこにでもあります。",
+   "ar": "الكونفينينس في كل حتة",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ja-a2-day29-s07",
+   "ja": "にほんじんはとてもしんせつです。",
+   "ar": "اليابانيين طيبين جداً",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ja-a2-day29-s08",
+   "ja": "まだにほんごがへたです。",
+   "ar": "لسه ياباني ضعيف",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ja-a2-day29-s09",
+   "ja": "でも、まいにちべんきょうしています。",
+   "ar": "بس بذاكر كل يوم",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ja-a2-day29-s10",
+   "ja": "にほんのせいかつがすきです。",
+   "ar": "بحب الحياة في اليابان",
+   "bytes": 18624
+  }
+ ]
+}

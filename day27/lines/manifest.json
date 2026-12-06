@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ja-a2-day27-s01",
+   "ja": "にほんごのべんきょうはどうですか。",
+   "ar": "دراستك للياباني إيه أخبارها؟",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ja-a2-day27-s02",
+   "ja": "まいにちさんじゅっぷんべんきょうします。",
+   "ar": "بذاكر كل يوم 30 دقيقة",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ja-a2-day27-s03",
+   "ja": "たんごをおぼえるのがたいへんです。",
+   "ar": "حفظ الكلمات صعب",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ja-a2-day27-s04",
+   "ja": "しけんがあります。",
+   "ar": "عندي امتحان",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ja-a2-day27-s05",
+   "ja": "あしたテストをうけます。",
+   "ar": "بكرة هدخل اختبار",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ja-a2-day27-s06",
+   "ja": "よくできました。",
+   "ar": "عملت كويس",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ja-a2-day27-s07",
+   "ja": "ここがわかりません。",
+   "ar": "ده مش فاهمه",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ja-a2-day27-s08",
+   "ja": "もういちどせつめいしてください。",
+   "ar": "اشرح تاني لو سمحت",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ja-a2-day27-s09",
+   "ja": "ゆっくりよめます。",
+   "ar": "أقدر أقرا على مهلي",
+   "bytes": 15744
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ja-a2-day27-s10",
+   "ja": "がんばってください！",
+   "ar": "شد حيلك!",
+   "bytes": 12864
+  }
+ ]
+}
