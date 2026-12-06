@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ja-a2-day25-s01",
+   "ja": "どんなへやにすみたいですか。",
+   "ar": "عايز تسكن في أوضة إزاي؟",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ja-a2-day25-s02",
+   "ja": "えきにちかいへやがいいです。",
+   "ar": "عايز أوضة قريبة من المحطة",
+   "bytes": 17088
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ja-a2-day25-s03",
+   "ja": "やちんはいくらですか。",
+   "ar": "الإيجار بكام؟",
+   "bytes": 18624
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ja-a2-day25-s04",
+   "ja": "へやをみせてもらえますか。",
+   "ar": "ممكن توريني الأوضة؟",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ja-a2-day25-s05",
+   "ja": "とてもしずかでいいです。",
+   "ar": "هادية جداً وحلوة",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ja-a2-day25-s06",
+   "ja": "ひっこしはらいげつです。",
+   "ar": "النقل الشهر الجاي",
+   "bytes": 18624
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ja-a2-day25-s07",
+   "ja": "にもつがたくさんあります。",
+   "ar": "عندي عفش كتير",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ja-a2-day25-s08",
+   "ja": "でんきとみずをとめます。",
+   "ar": "هقفل الكهربا والميّة",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ja-a2-day25-s09",
+   "ja": "となりにだれがすんでいますか。",
+   "ar": "مين ساكن جنبي؟",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ja-a2-day25-s10",
+   "ja": "ここにきめます。",
+   "ar": "هستقر على المكان ده",
+   "bytes": 10752
+  }
+ ]
+}
