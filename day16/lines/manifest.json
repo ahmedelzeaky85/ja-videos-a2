@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ja-a2-day16-s01",
+   "ja": "なにがすきですか。",
+   "ar": "بتحب إيه؟",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ja-a2-day16-s02",
+   "ja": "わたしはコーヒーがすきです。",
+   "ar": "أنا بحب القهوة",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ja-a2-day16-s03",
+   "ja": "おさけはのみません。",
+   "ar": "مش بشرب خمرة",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ja-a2-day16-s04",
+   "ja": "からいものはにがてです。",
+   "ar": "الأكل الحار مش بحبه",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ja-a2-day16-s05",
+   "ja": "このいろがとてもすきです。",
+   "ar": "بحب اللون ده جداً",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ja-a2-day16-s06",
+   "ja": "どんなおんがくがすきですか。",
+   "ar": "بتحب أي نوع موسيقى؟",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ja-a2-day16-s07",
+   "ja": "わたしはあまりテレビをみません。",
+   "ar": "أنا مش بتفرج على تلفزيون كتير",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ja-a2-day16-s08",
+   "ja": "それもすきです。",
+   "ar": "ده كمان بحبه",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ja-a2-day16-s09",
+   "ja": "すこしにがてですが、がんばります。",
+   "ar": "مش بحبه أوي بس هحاول",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ja-a2-day16-s10",
+   "ja": "たのしいですね！",
+   "ar": "ده ممتع!",
+   "bytes": 12864
+  }
+ ]
+}

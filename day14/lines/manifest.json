@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ja-a2-day14-s01",
+   "ja": "しゅみはなんですか。",
+   "ar": "إيه هوايتك؟",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ja-a2-day14-s02",
+   "ja": "わたしのしゅみはおんがくです。",
+   "ar": "هوايتي الموسيقى",
+   "bytes": 33024
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ja-a2-day14-s03",
+   "ja": "ギターをひきます。",
+   "ar": "بعزف جيتار",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ja-a2-day14-s04",
+   "ja": "まいにちほんをよみます。",
+   "ar": "بقرا كل يوم",
+   "bytes": 19584
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ja-a2-day14-s05",
+   "ja": "えいがをみるのがすきです。",
+   "ar": "بحب أتفرج على أفلام",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ja-a2-day14-s06",
+   "ja": "りょこうがだいすきです。",
+   "ar": "بحب السفر جداً",
+   "bytes": 21504
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ja-a2-day14-s07",
+   "ja": "スポーツはあまりしません。",
+   "ar": "مش بلعب رياضة كتير",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ja-a2-day14-s08",
+   "ja": "にほんごをべんきょうするのがたのしいです。",
+   "ar": "دراسة الياباني ممتعة",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ja-a2-day14-s09",
+   "ja": "しゃしんをとるのがすきですか。",
+   "ar": "بتحب تصور؟",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ja-a2-day14-s10",
+   "ja": "こんどいっしょにしましょう。",
+   "ar": "خلينا نعمل كده مع بعض المرة الجاية",
+   "bytes": 13632
+  }
+ ]
+}
