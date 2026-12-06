@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ja-a2-day08-s01",
+   "ja": "まいにちなんじにおきますか。",
+   "ar": "بتصحى كل يوم الساعة كام؟",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ja-a2-day08-s02",
+   "ja": "ろくじにおきて、シャワーをあびます。",
+   "ar": "بصحى 6 وبستحمى",
+   "bytes": 23808
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ja-a2-day08-s03",
+   "ja": "あさごはんをたべて、かいしゃへいきます。",
+   "ar": "بفطر وبروح الشغل",
+   "bytes": 36672
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ja-a2-day08-s04",
+   "ja": "ひるごはんはともだちといっしょにたべます。",
+   "ar": "بغدا مع صاحبي",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ja-a2-day08-s05",
+   "ja": "ごごはとてもいそがしいです。",
+   "ar": "بعد الضهر مشغول جداً",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ja-a2-day08-s06",
+   "ja": "よるはうちでべんきょうします。",
+   "ar": "بالليل بذاكر في البيت",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ja-a2-day08-s07",
+   "ja": "せんたくはどようびにします。",
+   "ar": "بغسل الهدوم يوم السبت",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ja-a2-day08-s08",
+   "ja": "そうじはにちようびにします。",
+   "ar": "بنضف يوم الحد",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ja-a2-day08-s09",
+   "ja": "まいにちすこしテレビをみます。",
+   "ar": "كل يوم بتفرج على تلفزيون شوية",
+   "bytes": 26112
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ja-a2-day08-s10",
+   "ja": "よるおそくまでおきていません。",
+   "ar": "مش بسهر لوقت متأخر",
+   "bytes": 20928
+  }
+ ]
+}
