@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ja-a2-day04-s01",
+   "ja": "これはいくらですか。",
+   "ar": "ده بكام؟",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ja-a2-day04-s02",
+   "ja": "せんえんです。",
+   "ar": "بألف ين",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ja-a2-day04-s03",
+   "ja": "ちょっとたかいですね。",
+   "ar": "غالي شوية",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ja-a2-day04-s04",
+   "ja": "もうすこしやすいのはありますか。",
+   "ar": "في أرخص شوية؟",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ja-a2-day04-s05",
+   "ja": "これをください。",
+   "ar": "هات ده لو سمحت",
+   "bytes": 11712
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ja-a2-day04-s06",
+   "ja": "カードではらえますか。",
+   "ar": "أقدر أدفع بالكارت؟",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ja-a2-day04-s07",
+   "ja": "おおきいサイズはありますか。",
+   "ar": "في مقاس أكبر؟",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ja-a2-day04-s08",
+   "ja": "これをためしてもいいですか。",
+   "ar": "ممكن أقيسه؟",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ja-a2-day04-s09",
+   "ja": "レシートをください。",
+   "ar": "عايز الفاتورة",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ja-a2-day04-s10",
+   "ja": "またきます。",
+   "ar": "هاجي تاني",
+   "bytes": 12288
+  }
+ ]
+}
